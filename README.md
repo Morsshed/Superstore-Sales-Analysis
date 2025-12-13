@@ -35,6 +35,9 @@ This chart visualizes profit performance across the Superstore dataset, helping 
 
 ![Profit Analysis](https://raw.githubusercontent.com/Morsshed/Superstore-Sales-Analysis/main/ExcelImages/Profit.png)
 
+### Excel Functions Applied:
+###### Profit Margin (%)
+                          (Profit /Sales)*100
 ### Description
 Profit is typically calculated as Sales − Cost, aggregated using Excel tools.
 
