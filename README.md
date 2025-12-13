@@ -9,11 +9,11 @@ This visualization summarizes total sales performance from the Superstore datase
 ### Description
 The visualization is based on summarized sales data, typically using Excel formulas or Pivot Tables.
 
-Sales values aggregated using SUM
+► Sales values aggregated using SUM
 
-Data grouped by time, category, or region
+► Data grouped by time, category, or region
 
-Cleaned and structured data ensures accuracy
+► Cleaned and structured data ensures accuracy
 
 ## Top Customers (Pivot Table)
 This visualization ranks the top customers by total sales, helping identify high-value customers who contribute the most to overall revenue.
@@ -23,11 +23,11 @@ This visualization ranks the top customers by total sales, helping identify high
 ### Description
 The analysis is built using aggregated sales data, typically summarized through Pivot Tables or formulas.
 
-Sales aggregated using SUM of Sales
+► Sales aggregated using SUM of Sales
 
-Customers grouped by Customer Name / ID
+► Customers grouped by Customer Name / ID
 
-Data sorted in descending order to show top contributors
+► Data sorted in descending order to show top contributors
 
 ## Profit Analysis (Pivot Table)
 
@@ -38,8 +38,8 @@ This chart visualizes profit performance across the Superstore dataset, helping 
 ### Description
 Profit is typically calculated as Sales − Cost, aggregated using Excel tools.
 
-Profit derived from transactional data
+► Profit derived from transactional data
 
-Summarized using Pivot Tables or formulas
+► Summarized using Pivot Tables or formulas
 
-Grouped by dimensions such as category, region, or time
+► Grouped by dimensions such as category, region, or time
